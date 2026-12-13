@@ -19,3 +19,7 @@ public/*check_*.php
 public/*test_*.php
 public/*verify*.php
 *.txt
+
+# Client documents and archives stay out of the repository
+/docs/
+*.zip
